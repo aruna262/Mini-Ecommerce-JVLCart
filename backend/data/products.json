@@ -1,0 +1,87 @@
+
+[
+  {
+    "name": "Women's Floral Printed Kurti",
+    "price": 1299,
+    "description": "Beautiful floral printed cotton kurti suitable for casual wear and daily outings.",
+    "ratings": 4.5,
+    "images": [
+      { "image": "/images/products/1.jpg" }
+    ],
+    "category": "Fashion",
+    "seller": "Amazon",
+    "stock": 15
+  },
+  {
+    "name": "Men's Casual Sneakers",
+    "price": 1899,
+    "description": "Comfortable and stylish sneakers designed for everyday walking and casual outfits.",
+    "ratings": 4.3,
+    "images": [
+      { "image": "/images/products/2.jpg" }
+    ],
+    "category": "Footwear",
+    "seller": "Flipkart",
+    "stock": 20
+  },
+  {
+    "name": "Wireless Bluetooth Headphones",
+    "price": 1499,
+    "description": "Wireless headphones with clear sound, comfortable ear cushions and long battery life.",
+    "ratings": 4.6,
+    "images": [
+      { "image": "/images/products/3.jpg" }
+    ],
+    "category": "Electronics",
+    "seller": "Amazon",
+    "stock": 12
+  },
+  {
+    "name": "Smart Fitness Watch",
+    "price": 2499,
+    "description": "Smart fitness watch with activity tracking, notifications and heart rate monitoring.",
+    "ratings": 4.4,
+    "images": [
+      { "image": "/images/products/4.jpg" }
+    ],
+    "category": "Accessories",
+    "seller": "Flipkart",
+    "stock": 10
+  },
+  {
+    "name": "Women's Handbag",
+    "price": 999,
+    "description": "Elegant everyday handbag with spacious compartments and a stylish design.",
+    "ratings": 4.2,
+    "images": [
+      { "image": "/images/products/5.jpg" }
+    ],
+    "category": "Fashion",
+    "seller": "Amazon",
+    "stock": 18
+  },
+  {
+    "name": "Electric Coffee Maker",
+    "price": 2199,
+    "description": "Easy-to-use electric coffee maker for preparing fresh coffee at home.",
+    "ratings": 4.5,
+    "images": [
+      { "image": "/images/products/6.jpg" }
+    ],
+    "category": "Home & Kitchen",
+    "seller": "Flipkart",
+    "stock": 8
+  },
+  {
+    "name": "Sports Water Bottle",
+    "price": 499,
+    "description": "Reusable lightweight water bottle suitable for sports, workouts and outdoor activities.",
+    "ratings": 4.3,
+    "images": [
+      { "image": "/images/products/7.jpg" }
+    ],
+    "category": "Sports",
+    "seller": "Amazon",
+    "stock": 25
+  }
+]
